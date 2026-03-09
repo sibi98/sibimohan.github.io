@@ -2,548 +2,580 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Sibi M — Business Analyst | Power BI | Agile | AML | Digital Transformation | Chennai</title>
-<meta name="description" content="Sibi M — Strategic Business Analyst with 3+ years at Societe Generale. Expertise in requirements elicitation, process mapping, Power BI, SQL, Agile Scrum, stakeholder management, and AI-driven digital transformation."/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Sibi M — Business Analyst | AML &amp; Financial Services | Power BI | IBM Certified | Chennai</title>
+<meta name="description" content="Sibi M — AML Transaction Monitoring professional transitioning into Business Analysis. 3+ years at Société Générale. IBM Certified Business Analytics. Power BI, KYC, SQL, Stakeholder Management. Chennai."/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 :root{
-  --bg:#f2ede4;--bg2:#ebe5db;--bg3:#faf7f2;
-  --surface:#ffffff;
-  --border:rgba(110,88,55,0.14);--border2:rgba(110,88,55,0.07);
-  --gold:#8c621e;--gold-d:rgba(140,98,30,0.12);--gold-l:rgba(140,98,30,0.28);
-  --teal:#1f7070;
-  --ink:#1a1712;--ink2:#38322a;--muted:#6a5c4a;
+  --bg:#f2ede4; --bg2:#ebe5da; --bg3:#faf7f2;
+  --surf:#ffffff;
+  --bdr:rgba(100,80,50,.14); --bdr2:rgba(100,80,50,.07);
+  --gold:#8c6228; --gd:rgba(140,98,40,.12); --gl:rgba(140,98,40,.28);
+  --teal:#1f6e6e;
+  --ink:#1a1612; --txt:#2e2820; --mut:#6a5c4a;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
-body{font-family:"Jost",sans-serif;background:var(--bg);color:var(--ink2);line-height:1.7;overflow-x:hidden;}
-
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:16px 72px;background:rgba(242,237,228,0.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
-.nav-logo{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;letter-spacing:.06em;color:var(--ink);text-decoration:none;}
-.nav-logo span{color:var(--gold);}
-.nav-links{display:flex;gap:32px;list-style:none;}
-.nav-links a{font-size:.68rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;position:relative;padding-bottom:3px;}
-.nav-links a::after{content:"";position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--gold);transition:width .25s;}
-.nav-links a:hover,.nav-links a.active{color:var(--gold);}
-.nav-links a:hover::after,.nav-links a.active::after{width:100%;}
-
-/* ── HERO ── */
+body{font-family:"Jost",sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;overflow-x:hidden;}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:16px 72px;background:rgba(242,237,228,.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--bdr);}
+.nlogo{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;letter-spacing:.06em;color:var(--ink);text-decoration:none;}
+.nlogo span{color:var(--gold);}
+.nlinks{display:flex;gap:28px;list-style:none;}
+.nlinks a{font-size:.67rem;font-weight:500;letter-spacing:.17em;text-transform:uppercase;color:var(--mut);text-decoration:none;transition:color .2s;position:relative;padding-bottom:2px;}
+.nlinks a::after{content:"";position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--gold);transition:width .25s;}
+.nlinks a:hover,.nlinks a.act{color:var(--gold);}
+.nlinks a:hover::after,.nlinks a.act::after{width:100%;}
 .hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:72px;}
-.hero-left{display:flex;flex-direction:column;justify-content:center;padding:80px 60px 80px 80px;position:relative;}
-.hero-left::after{content:"";position:absolute;right:0;top:15%;bottom:15%;width:1px;background:linear-gradient(to bottom,transparent,var(--border) 30%,var(--border) 70%,transparent);}
-.hero-right{display:flex;align-items:center;justify-content:center;padding:80px 80px 80px 60px;background:var(--bg2);}
-
-.tag-line{display:flex;align-items:center;gap:10px;font-size:.67rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;}
-.tag-line::before{content:"";width:28px;height:1px;background:var(--gold);flex-shrink:0;}
-
-h1.hero-name{font-family:"Cormorant Garamond",serif;font-size:clamp(3.8rem,6.5vw,7rem);font-weight:300;line-height:.92;color:var(--ink);margin-bottom:8px;}
-h1.hero-name strong{font-weight:600;color:var(--gold);}
-.hero-subtitle{font-family:"Cormorant Garamond",serif;font-size:clamp(1rem,1.7vw,1.42rem);font-weight:400;font-style:italic;color:var(--muted);margin-bottom:28px;}
-.hero-rule{width:42px;height:1px;background:var(--gold-l);margin-bottom:24px;}
-.hero-bio{font-size:.94rem;font-weight:300;color:var(--muted);max-width:420px;line-height:1.9;margin-bottom:40px;}
-.hero-bio strong{color:var(--teal);font-weight:500;}
-.ctas{display:flex;gap:12px;flex-wrap:wrap;}
-.btn-dark{display:inline-flex;align-items:center;padding:12px 28px;background:var(--ink);color:#fff;font-size:.7rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:background .22s,transform .2s;}
-.btn-dark:hover{background:var(--gold);transform:translateY(-2px);}
-.btn-ghost{display:inline-flex;align-items:center;padding:11px 28px;border:1.5px solid var(--ink);color:var(--ink);font-size:.7rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:all .22s;}
-.btn-ghost:hover{background:var(--ink);color:#fff;transform:translateY(-2px);}
-
-/* PHOTO */
-.photo-wrap{position:relative;width:290px;isolation:isolate;}
-.photo-wrap::before{content:"";position:absolute;top:-12px;right:-12px;width:100%;height:100%;border:1.5px solid var(--gold-l);z-index:0;pointer-events:none;}
-.photo-wrap::after{content:"";position:absolute;bottom:-12px;left:-12px;width:100%;height:100%;border:1px solid var(--border);z-index:0;pointer-events:none;}
-.photo-wrap img{display:block;width:100%;height:370px;object-fit:cover;object-position:top center;position:relative;z-index:1;filter:contrast(1.03) saturate(.95);}
-.photo-badge{position:absolute;bottom:-20px;left:-20px;z-index:2;background:var(--ink);padding:14px 18px;border-left:3px solid var(--gold);}
-.photo-badge-n{font-family:"Cormorant Garamond",serif;font-size:2rem;font-weight:600;color:#e8c87a;line-height:1;display:block;}
-.photo-badge-l{font-size:.62rem;font-weight:400;letter-spacing:.11em;text-transform:uppercase;color:rgba(255,255,255,.6);display:block;margin-top:3px;}
-
-/* ── METRICS ── */
+.hl{display:flex;flex-direction:column;justify-content:center;padding:80px 60px 80px 80px;position:relative;}
+.hl::after{content:"";position:absolute;right:0;top:12%;bottom:12%;width:1px;background:linear-gradient(to bottom,transparent,var(--bdr) 25%,var(--bdr) 75%,transparent);}
+.hr{display:flex;align-items:center;justify-content:center;padding:80px 80px 80px 60px;background:var(--bg2);}
+.etag{display:flex;align-items:center;gap:10px;font-size:.66rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:22px;}
+.etag::before{content:"";width:26px;height:1px;background:var(--gold);}
+.hname{font-family:"Cormorant Garamond",serif;font-size:clamp(3.6rem,6vw,6.2rem);font-weight:300;line-height:.95;color:var(--ink);margin-bottom:8px;}
+.hname strong{font-weight:600;color:var(--gold);}
+.hrole{font-family:"Cormorant Garamond",serif;font-size:clamp(.95rem,1.6vw,1.35rem);font-style:italic;color:var(--mut);margin-bottom:26px;}
+.hrule{width:38px;height:2px;background:var(--gl);margin-bottom:22px;}
+.hbio{font-size:.93rem;font-weight:300;color:var(--mut);max-width:420px;line-height:1.9;margin-bottom:38px;}
+.hbio strong{color:var(--teal);font-weight:500;}
+.hctas{display:flex;gap:11px;flex-wrap:wrap;}
+.btn-ink{display:inline-flex;align-items:center;padding:12px 26px;background:var(--ink);color:#fff;font-size:.69rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:background .25s,transform .2s;}
+.btn-ink:hover{background:var(--gold);transform:translateY(-2px);}
+.btn-bdr{display:inline-flex;align-items:center;padding:11px 26px;border:1.5px solid var(--ink);color:var(--ink);font-size:.69rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:all .25s;}
+.btn-bdr:hover{background:var(--ink);color:#fff;transform:translateY(-2px);}
+.pframe{position:relative;width:280px;isolation:isolate;}
+.pframe::before{content:"";position:absolute;top:-12px;right:-12px;width:100%;height:100%;border:1.5px solid var(--gl);z-index:0;pointer-events:none;}
+.pframe::after{content:"";position:absolute;bottom:-12px;left:-12px;width:100%;height:100%;border:1px solid var(--bdr);z-index:0;pointer-events:none;}
+.pframe img{display:block;width:100%;height:360px;object-fit:cover;object-position:top center;position:relative;z-index:1;}
+.pbadge{position:absolute;bottom:-16px;left:24px;z-index:2;background:var(--surf);border:1px solid var(--bdr);border-left:3px solid var(--gold);padding:13px 16px;box-shadow:0 4px 14px rgba(0,0,0,.09);}
+.pbadge strong{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:600;color:var(--gold);line-height:1;display:block;}
+.pbadge span{font-size:.61rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-top:2px;display:block;}
 .metrics{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);border-top:3px solid var(--gold);}
-.metric{padding:32px 24px;text-align:center;border-right:1px solid rgba(255,255,255,.07);transition:background .2s;}
-.metric:last-child{border-right:none;}
-.metric:hover{background:rgba(255,255,255,.04);}
-.metric-n{font-family:"Cormorant Garamond",serif;font-size:2.6rem;font-weight:600;color:#e8c87a;line-height:1;display:block;}
-.metric-l{font-size:.67rem;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.48);margin-top:7px;display:block;}
-
-/* ── SECTIONS ── */
+.met{padding:32px 22px;text-align:center;border-right:1px solid rgba(255,255,255,.07);}
+.met:last-child{border-right:none;}
+.mnum{font-family:"Cormorant Garamond",serif;font-size:2.5rem;font-weight:600;color:#e0bb6a;line-height:1;display:block;}
+.mlbl{font-size:.67rem;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-top:7px;display:block;}
 section{padding:96px 80px;}
-.eyebrow{display:flex;align-items:center;gap:10px;font-size:.67rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
-.eyebrow::before{content:"";width:24px;height:1px;background:var(--gold);flex-shrink:0;}
-h2.sec-title{font-family:"Cormorant Garamond",serif;font-size:clamp(2.1rem,3.6vw,3.2rem);font-weight:400;line-height:1.15;color:var(--ink);margin-bottom:12px;}
-h2.sec-title em{font-style:italic;color:var(--gold);}
-.sec-sub{font-size:.94rem;font-weight:300;color:var(--muted);max-width:500px;line-height:1.9;margin-bottom:0;}
-hr.div{border:none;border-top:1px solid var(--border);margin:0 80px;}
-
-/* ── ABOUT ── */
-.about-sec{background:var(--bg3);}
-.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:72px;align-items:start;margin-top:56px;}
-.about-text p{font-size:.96rem;font-weight:300;color:var(--ink2);line-height:1.95;margin-bottom:16px;}
-.about-text p:last-child{margin-bottom:0;}
-.about-text strong{color:var(--teal);font-weight:500;}
+.eye{display:flex;align-items:center;gap:10px;font-size:.66rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:13px;}
+.eye::before{content:"";width:22px;height:1px;background:var(--gold);}
+.sttl{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:400;line-height:1.15;color:var(--ink);margin-bottom:11px;}
+.sttl em{font-style:italic;color:var(--gold);}
+.ssub{font-size:.92rem;font-weight:300;color:var(--mut);max-width:490px;line-height:1.9;}
+hr.div{border:none;border-top:1px solid var(--bdr);margin:0 80px;}
+.about{background:var(--bg3);}
+.agrid{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;margin-top:52px;}
+.atxt p{font-size:.95rem;font-weight:300;color:var(--txt);line-height:1.95;margin-bottom:15px;}
+.atxt p:last-child{margin-bottom:0;}
+.atxt strong{color:var(--teal);font-weight:500;}
 .pillars{display:flex;flex-direction:column;gap:2px;}
-.pillar{padding:18px 20px;border:1px solid var(--border);border-left:2px solid transparent;background:var(--bg3);transition:all .25s;cursor:default;}
-.pillar:hover{border-left-color:var(--gold);background:var(--surface);}
-.p-icon{font-size:1rem;margin-bottom:6px;display:block;}
-.pillar h4{font-family:"Cormorant Garamond",serif;font-size:.98rem;font-weight:600;color:var(--ink);margin-bottom:4px;}
-.pillar p{font-size:.8rem;font-weight:300;color:var(--muted);line-height:1.6;}
-
+.pil{padding:17px 19px;border:1px solid var(--bdr2);border-left:2px solid transparent;background:var(--bg);transition:all .25s;cursor:default;}
+.pil:hover{background:var(--surf);border-left-color:var(--gold);}
+.pico{font-size:.95rem;margin-bottom:5px;display:block;}
+.pil h4{font-family:"Cormorant Garamond",serif;font-size:.96rem;font-weight:600;color:var(--ink);margin-bottom:4px;}
+.pil p{font-size:.8rem;font-weight:300;color:var(--mut);line-height:1.6;}
+.kwstrip{background:var(--bg2);padding:30px 80px;}
+.kwlbl{font-size:.66rem;font-weight:500;letter-spacing:.17em;text-transform:uppercase;color:var(--gold);margin-bottom:11px;}
+.kwtags{display:flex;flex-wrap:wrap;gap:6px;}
+.kwtag{font-size:.73rem;padding:5px 12px;border:1px solid var(--bdr);background:var(--surf);color:var(--mut);transition:all .2s;cursor:default;}
+.kwtag:hover{border-color:var(--gold);color:var(--gold);}
 /* ── EXPERIENCE ── */
-.exp-sec{background:var(--bg2);}
-.exp-block{margin-top:60px;display:grid;grid-template-columns:196px 1fr;border:1px solid var(--border);overflow:hidden;}
-.exp-block+.exp-block{margin-top:16px;}
-.exp-side{background:var(--bg3);padding:32px 24px;border-right:1px solid var(--border);display:flex;flex-direction:column;}
-.exp-co{font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:600;color:var(--ink);line-height:1.2;margin-bottom:11px;}
-.exp-period{display:inline-block;font-size:.61rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;padding:4px 9px;background:var(--gold-d);color:var(--gold);border:1px solid var(--gold-l);margin-bottom:7px;width:fit-content;}
-.exp-city{font-size:.75rem;font-weight:300;color:var(--muted);}
-.exp-hr{width:22px;height:1px;background:var(--gold-l);margin:18px 0;}
-.exp-role{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);line-height:1.55;}
-.exp-body{padding:32px 40px;background:var(--surface);}
-.exp-lead{font-size:.93rem;font-weight:300;color:var(--muted);line-height:1.85;padding-bottom:18px;border-bottom:1px solid var(--border2);margin-bottom:18px;}
-.exp-lead strong{color:var(--ink2);font-weight:400;}
-ul.bullets{list-style:none;display:flex;flex-direction:column;gap:12px;margin:0;padding:0;}
-ul.bullets li{display:grid;grid-template-columns:16px 1fr;gap:10px;font-size:.91rem;font-weight:300;color:var(--ink2);line-height:1.75;}
-ul.bullets li::before{content:"›";color:var(--gold);font-size:1.05rem;line-height:1.65;font-weight:700;}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px;padding-top:16px;border-top:1px solid var(--border2);}
-.tag{font-size:.61rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--border);color:var(--muted);transition:all .2s;cursor:default;}
-.tag:hover{border-color:var(--gold-l);color:var(--gold);}
+.expsec{background:var(--bg);}
+.expblk{
+  margin-top:48px;
+  display:flex;          /* flex instead of grid — avoids column bleed issues */
+  flex-direction:row;
+  border:1px solid var(--bdr);
+  background:var(--surf);
+}
+.expblk+.expblk{margin-top:24px;}
 
-/* ── SKILLS ── */
-.skills-sec{background:var(--bg3);}
-.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px;}
-.sk-card{background:var(--surface);padding:30px 26px;border-top:2px solid transparent;transition:border-color .25s,background .25s;}
-.sk-card:hover{border-top-color:var(--gold);background:var(--bg2);}
-.sk-icon{font-size:1.4rem;margin-bottom:12px;display:block;}
-.sk-card h3{font-family:"Cormorant Garamond",serif;font-size:1.05rem;font-weight:600;color:var(--ink);margin-bottom:16px;}
-.sk-list{display:flex;flex-direction:column;gap:10px;}
-.sk-row{display:flex;flex-direction:column;gap:4px;}
-.sk-top{display:flex;justify-content:space-between;font-size:.77rem;font-weight:400;color:var(--muted);}
-.sk-bar{height:2px;background:rgba(0,0,0,.09);overflow:hidden;}
-.sk-fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--teal));transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.23,1,.32,1);}
-.sk-fill.go{transform:scaleX(1);}
+/* Left sidebar — fixed width, never shrinks */
+.expsb{
+  flex:0 0 200px;
+  width:200px;
+  background:var(--bg2);
+  padding:32px 22px;
+  border-right:1px solid var(--bdr);
+  display:flex;
+  flex-direction:column;
+  box-sizing:border-box;
+}
+.expco{
+  font-family:"Cormorant Garamond",serif;
+  font-size:1.25rem;font-weight:600;color:var(--ink);
+  line-height:1.3;margin-bottom:12px;
+}
+.expbdg{
+  display:block;
+  font-size:.59rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+  padding:4px 8px;
+  background:var(--gd);color:var(--gold);border:1px solid var(--gl);
+  margin-bottom:8px;width:fit-content;
+}
+.exploc{font-size:.74rem;font-weight:300;color:var(--mut);line-height:1.55;}
+.exprule{width:22px;height:1px;background:var(--gl);margin:18px 0;flex-shrink:0;}
+.exprole{font-size:.68rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);line-height:1.6;}
 
-/* ── CREDENTIALS ── */
-.cred-sec{background:var(--bg);}
-.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:56px;}
-.cred-head{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:400;font-style:italic;color:var(--gold);margin-bottom:24px;}
-.cert-list{display:flex;flex-direction:column;gap:2px;}
-.cert-row{display:flex;align-items:flex-start;gap:13px;padding:14px 16px;border:1px solid var(--border);background:var(--surface);transition:all .2s;cursor:default;}
-.cert-row:hover{border-color:var(--gold-l);}
-.cert-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:6px;}
-.cert-row h4{font-size:.85rem;font-weight:500;color:var(--ink);margin-bottom:2px;}
-.cert-row p{font-size:.75rem;font-weight:300;color:var(--muted);}
-.edu-list{display:flex;flex-direction:column;gap:24px;}
-.edu-item{padding-left:16px;border-left:2px solid var(--gold-l);}
-.edu-yr{font-size:.65rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
-.edu-item h4{font-family:"Cormorant Garamond",serif;font-size:1rem;font-weight:600;color:var(--ink);margin-bottom:3px;}
-.edu-item p{font-size:.8rem;font-weight:300;color:var(--muted);line-height:1.55;}
+/* Right body — fills remaining space, never overflows into sidebar */
+.expbd{
+  flex:1 1 0;
+  min-width:0;
+  padding:32px 40px;
+  background:var(--surf);
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  box-sizing:border-box;
+}
+.expintro{
+  font-size:.9rem;font-weight:300;color:var(--mut);line-height:1.88;
+  padding-bottom:16px;border-bottom:1px solid var(--bdr2);
+  margin:0;
+}
+.expintro strong{color:var(--ink);font-weight:500;}
 
-/* ── ACHIEVEMENTS ── */
-.ach-sec{background:var(--bg2);}
-.ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:56px;}
-.ach-card{padding:32px;background:var(--surface);position:relative;overflow:hidden;transition:background .25s;}
-.ach-card:hover{background:var(--bg3);}
-.ach-card::before{content:attr(data-n);position:absolute;top:-6px;right:14px;font-family:"Cormorant Garamond",serif;font-size:5.5rem;font-weight:700;color:rgba(140,98,30,.05);line-height:1;pointer-events:none;}
-.ach-card:hover::before{color:rgba(140,98,30,.09);}
-.ach-ico{font-size:1.5rem;margin-bottom:12px;display:block;}
-.ach-card h4{font-family:"Cormorant Garamond",serif;font-size:1.05rem;font-weight:600;color:var(--ink);margin-bottom:9px;}
-.ach-card p{font-size:.85rem;font-weight:300;color:var(--muted);line-height:1.8;}
-
-/* ── TESTIMONIALS ── */
-.testi-sec{background:var(--bg3);}
-.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px;}
-.testi-card{background:var(--surface);padding:32px 28px;display:flex;flex-direction:column;border-top:2px solid transparent;transition:border-color .25s,background .25s;}
-.testi-card:hover{border-top-color:var(--gold);background:var(--bg2);}
-.testi-q{font-family:"Cormorant Garamond",serif;font-size:4.5rem;font-weight:700;color:var(--gold-l);line-height:.5;margin-bottom:18px;display:block;user-select:none;}
-.testi-text{font-size:.88rem;font-weight:300;color:var(--ink2);line-height:1.85;font-style:italic;flex:1;margin-bottom:24px;}
-.testi-rule{width:28px;height:1px;background:var(--gold-l);margin-bottom:20px;}
-.testi-author{display:flex;align-items:center;gap:12px;}
-.testi-av{width:42px;height:42px;border-radius:50%;background:var(--gold-d);border:1.5px solid var(--gold-l);display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:1rem;font-weight:600;color:var(--gold);flex-shrink:0;}
-.testi-info{display:flex;flex-direction:column;gap:2px;}
-.testi-name{font-size:.86rem;font-weight:600;color:var(--ink);}
-.testi-role{font-size:.73rem;font-weight:300;color:var(--muted);line-height:1.45;}
-.testi-li{display:inline-flex;align-items:center;gap:5px;margin-top:5px;font-size:.65rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);text-decoration:none;transition:color .2s;}
-.testi-li:hover{color:var(--teal);}
-.testi-li-badge{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;background:var(--gold);color:#fff;font-size:.58rem;font-weight:700;border-radius:2px;transition:background .2s;font-style:normal;}
-.testi-li:hover .testi-li-badge{background:var(--teal);}
-
-/* ── CONTACT ── */
-.contact-sec{background:var(--bg);}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:56px;align-items:start;}
-.contact-links{display:flex;flex-direction:column;gap:2px;}
-.c-link{display:flex;align-items:center;gap:16px;padding:16px 20px;border:1px solid var(--border);background:var(--surface);text-decoration:none;color:inherit;transition:all .22s;}
-.c-link:hover{border-color:var(--gold-l);transform:translateX(5px);background:var(--bg3);}
-.c-ico{width:40px;height:40px;background:var(--gold-d);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;}
-.c-meta span{display:block;font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:2px;}
-.c-meta strong{font-size:.86rem;font-weight:400;color:var(--ink);}
-.c-panel{background:var(--ink);padding:40px;border-top:3px solid var(--gold);}
-.c-panel h3{font-family:"Cormorant Garamond",serif;font-size:1.75rem;font-weight:400;color:#fff;margin-bottom:12px;line-height:1.3;}
-.c-panel h3 em{font-style:italic;color:#e8c87a;}
-.c-panel p{font-size:.88rem;font-weight:300;color:rgba(255,255,255,.62);line-height:1.9;margin-bottom:28px;}
-.avail{display:flex;align-items:center;gap:8px;font-size:.68rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:#6bcfb0;margin-bottom:20px;}
-.avail::before{content:"";width:7px;height:7px;border-radius:50%;background:#6bcfb0;flex-shrink:0;animation:blink 2s infinite;}
-@keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
-.btn-gold{display:inline-block;padding:12px 28px;background:#c9a84c;color:var(--ink);font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:all .22s;}
-.btn-gold:hover{background:#dbbe6a;transform:translateY(-2px);}
-
-/* ── FOOTER ── */
-footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.07);padding:22px 80px;display:flex;align-items:center;justify-content:space-between;}
-.foot-brand{font-family:"Cormorant Garamond",serif;font-size:.92rem;font-weight:500;color:rgba(255,255,255,.38);}
-.foot-copy{font-size:.72rem;font-weight:300;color:rgba(255,255,255,.22);}
-
-/* ── REVEAL ── */
-/* Visible by default — JS adds .anim-ready before observing, so no flash of invisible content */
-.rv,.rl,.rr{opacity:1;transform:none;}
-.rv.anim-ready{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;}
-.rl.anim-ready{opacity:0;transform:translateX(-22px);transition:opacity .7s ease,transform .7s ease;}
-.rr.anim-ready{opacity:0;transform:translateX(22px);transition:opacity .7s ease,transform .7s ease;}
-.rv.anim-ready.show,.rl.anim-ready.show,.rr.anim-ready.show{opacity:1;transform:none;}
-
-/* ── RESPONSIVE ── */
+/* Bullets — block layout so <strong> flows inline naturally, no gaps */
+.expbul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:13px;}
+.expbul li{
+  display:block;
+  padding-left:22px;
+  position:relative;
+  font-size:.91rem;font-weight:300;color:var(--txt);line-height:1.82;
+}
+.expbul li::before{
+  content:"›";
+  position:absolute;left:0;top:0;
+  color:var(--gold);font-size:1.1rem;font-weight:700;
+  line-height:1.65;
+}
+.expbul li strong{font-weight:600;color:var(--ink);}
+.exptags{display:flex;flex-wrap:wrap;gap:6px;padding-top:14px;border-top:1px solid var(--bdr2);margin:0;}
+.exptag{
+  font-size:.6rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  padding:4px 10px;border:1px solid var(--bdr);color:var(--mut);
+  transition:all .2s;cursor:default;
+}
+.exptag:hover{border-color:var(--gl);color:var(--gold);}
+.skisec{background:var(--bg3);}
+.skigrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:52px;}
+.skicard{background:var(--bg);padding:28px 24px;border-top:2px solid transparent;transition:border-color .3s,background .3s;}
+.skicard:hover{border-top-color:var(--gold);background:var(--surf);}
+.skiico{font-size:1.35rem;margin-bottom:11px;display:block;}
+.skicard h3{font-family:"Cormorant Garamond",serif;font-size:1.03rem;font-weight:600;color:var(--ink);margin-bottom:16px;}
+.sklist{display:flex;flex-direction:column;gap:9px;}
+.skirow{display:flex;flex-direction:column;gap:4px;}
+.ktop{display:flex;justify-content:space-between;font-size:.76rem;font-weight:400;color:var(--mut);}
+.kbar{height:2px;background:var(--bdr);overflow:hidden;}
+.kfill{height:100%;background:linear-gradient(90deg,var(--gold),var(--teal));transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.23,1,.32,1);}
+.credsec{background:var(--bg2);}
+.credgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:52px;}
+.credh{font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:400;font-style:italic;color:var(--gold);margin-bottom:22px;}
+.certlist{display:flex;flex-direction:column;gap:2px;}
+.certrow{display:flex;align-items:flex-start;gap:11px;padding:13px 15px;border:1px solid var(--bdr2);background:var(--surf);transition:border-color .2s;cursor:default;}
+.certrow:hover{border-color:var(--gl);}
+.cdot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:7px;}
+.certrow h4{font-size:.84rem;font-weight:500;color:var(--ink);margin-bottom:2px;}
+.certrow p{font-size:.75rem;font-weight:300;color:var(--mut);}
+.edulist{display:flex;flex-direction:column;gap:20px;}
+.eduitem{padding-left:15px;border-left:2px solid var(--gl);}
+.eduyr{font-size:.64rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.eduitem h4{font-family:"Cormorant Garamond",serif;font-size:.98rem;font-weight:600;color:var(--ink);margin-bottom:3px;}
+.eduitem p{font-size:.79rem;font-weight:300;color:var(--mut);line-height:1.55;}
+.achsec{background:var(--bg3);}
+.achgrid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:52px;}
+.achcard{padding:30px;background:var(--bg);position:relative;overflow:hidden;transition:background .25s;}
+.achcard:hover{background:var(--surf);}
+.achcard::before{content:attr(data-n);position:absolute;top:-8px;right:13px;font-family:"Cormorant Garamond",serif;font-size:5.2rem;font-weight:700;color:rgba(140,98,40,.05);line-height:1;pointer-events:none;}
+.aico{font-size:1.45rem;margin-bottom:11px;display:block;}
+.achcard h4{font-family:"Cormorant Garamond",serif;font-size:1.03rem;font-weight:600;color:var(--ink);margin-bottom:8px;}
+.achcard p{font-size:.84rem;font-weight:300;color:var(--mut);line-height:1.8;}
+.testisec{background:var(--bg2);}
+.testigrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:52px;}
+.testicard{background:var(--surf);padding:30px 26px;display:flex;flex-direction:column;border-top:2px solid transparent;transition:border-color .3s;}
+.testicard:hover{border-top-color:var(--gold);}
+.tq{font-family:"Cormorant Garamond",serif;font-size:3.8rem;font-weight:700;color:var(--gl);line-height:.55;margin-bottom:16px;display:block;user-select:none;}
+.ttxt{font-size:.89rem;font-weight:300;color:var(--txt);line-height:1.85;font-style:italic;flex:1;margin-bottom:22px;}
+.tdiv{width:26px;height:1px;background:var(--gl);margin-bottom:18px;}
+.tauth{display:flex;align-items:center;gap:11px;}
+.tav{width:40px;height:40px;border-radius:50%;background:var(--gd);border:1.5px solid var(--gl);display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:.95rem;font-weight:600;color:var(--gold);flex-shrink:0;}
+.tinfo{display:flex;flex-direction:column;}
+.tname{font-size:.84rem;font-weight:600;color:var(--ink);margin-bottom:2px;}
+.trole{font-size:.73rem;font-weight:300;color:var(--mut);line-height:1.4;margin-bottom:5px;}
+.tli{display:inline-flex;align-items:center;gap:5px;font-size:.63rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);text-decoration:none;transition:color .2s;}
+.tli:hover{color:var(--teal);}
+.tli-ico{display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;background:var(--gold);color:#fff;font-size:.52rem;font-weight:700;border-radius:2px;transition:background .2s;}
+.tli:hover .tli-ico{background:var(--teal);}
+.consec{background:var(--bg3);}
+.congrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:52px;align-items:start;}
+.conlinks{display:flex;flex-direction:column;gap:2px;}
+.clink{display:flex;align-items:center;gap:15px;padding:15px 19px;border:1px solid var(--bdr2);background:var(--surf);text-decoration:none;color:inherit;transition:all .22s;}
+.clink:hover{border-color:var(--gl);transform:translateX(4px);}
+.xico{width:38px;height:38px;background:var(--gd);display:flex;align-items:center;justify-content:center;font-size:.95rem;flex-shrink:0;}
+.xmeta span{display:block;font-size:.61rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--mut);margin-bottom:1px;}
+.xmeta strong{font-size:.85rem;font-weight:400;color:var(--ink);}
+.cpanel{background:var(--ink);padding:38px;border-top:3px solid var(--gold);}
+.cpanel h3{font-family:"Cormorant Garamond",serif;font-size:1.65rem;font-weight:400;color:#fff;line-height:1.3;margin-bottom:11px;}
+.cpanel h3 em{font-style:italic;color:#e0bb6a;}
+.cpanel p{font-size:.87rem;font-weight:300;color:rgba(255,255,255,.62);line-height:1.9;margin-bottom:26px;}
+.avail{display:flex;align-items:center;gap:7px;font-size:.67rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:#6bcfb0;margin-bottom:18px;}
+.avail::before{content:"";width:7px;height:7px;border-radius:50%;background:#6bcfb0;flex-shrink:0;animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.3;}}
+.btng{display:inline-block;padding:11px 26px;background:#e0bb6a;color:var(--ink);font-size:.69rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:all .22s;}
+.btng:hover{background:#eecb7a;transform:translateY(-2px);}
+footer{background:var(--ink);border-top:2px solid var(--gold);padding:20px 80px;display:flex;align-items:center;justify-content:space-between;}
+.fbrand{font-family:"Cormorant Garamond",serif;font-size:.9rem;font-weight:500;color:rgba(255,255,255,.38);}
+.fcopy{font-size:.7rem;font-weight:300;color:rgba(255,255,255,.22);}
+/* Reveal: visible by default. JS adds .anim then .on for scroll animation */
+.rv,.rl,.rr{opacity:1;transform:none;transition:opacity .65s ease,transform .65s ease;}
+.rv.anim{opacity:0;transform:translateY(22px);}
+.rl.anim{opacity:0;transform:translateX(-22px);}
+.rr.anim{opacity:0;transform:translateX(22px);}
+.rv.anim.on,.rl.anim.on,.rr.anim.on{opacity:1;transform:none;}
 @media(max-width:900px){
-  nav{padding:14px 20px;}
-  .nav-links{display:none;}
+  nav{padding:13px 20px;}
+  .nlinks{display:none;}
   .hero{grid-template-columns:1fr;}
-  .hero-left{padding:56px 24px 36px;}
-  .hero-left::after{display:none;}
-  .hero-right{padding:32px 24px 72px;}
-  .photo-wrap{width:220px;}
-  section{padding:64px 24px;}
-  hr.div{margin:0 24px;}
-  .about-grid,.cred-grid,.contact-grid{grid-template-columns:1fr;gap:40px;}
-  .skills-grid,.ach-grid,.testi-grid{grid-template-columns:1fr;}
+  .hl{padding:52px 22px 34px;}.hl::after{display:none;}
+  .hr{padding:26px 22px 62px;}
+  .pframe{width:210px;}
+  section{padding:60px 22px;}
+  hr.div{margin:0 22px;}
+  .kwstrip{padding:24px 22px;}
+  .agrid,.credgrid,.congrid{grid-template-columns:1fr;gap:34px;}
+  .skigrid,.achgrid,.testigrid{grid-template-columns:1fr;}
   .metrics{grid-template-columns:1fr 1fr;}
-  .exp-block{grid-template-columns:1fr;}
-  .exp-side{border-right:none;border-bottom:1px solid var(--border);}
-  footer{flex-direction:column;gap:6px;text-align:center;padding:20px;}
+  .expblk{grid-template-columns:1fr;flex-direction:column;}
+  .expsb{flex:none;width:100%;border-right:none;border-bottom:1px solid var(--bdr);}
+  .expbd{padding:24px 22px;}
+  footer{flex-direction:column;gap:5px;text-align:center;padding:16px 22px;}
 }
 </style>
 </head>
 <body>
-
 <nav>
-  <a class="nav-logo" href="#home">Sibi <span>M.</span></a>
-  <ul class="nav-links">
+  <a class="nlogo" href="#home">Sibi <span>M.</span></a>
+  <ul class="nlinks">
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#testimonials">Recommendations</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#credentials">Credentials</a></li>
-    <li><a href="#testimonials">Recommendations</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
-
-<!-- HERO -->
 <div class="hero" id="home">
-  <div class="hero-left rl">
-    <div class="tag-line">Open to Business Analyst Opportunities</div>
-    <h1 class="hero-name">Sibi<br><strong>M.</strong></h1>
-    <p class="hero-subtitle">Business Analyst &nbsp;·&nbsp; Digital Transformation &nbsp;·&nbsp; AML &amp; Compliance</p>
-    <div class="hero-rule"></div>
-    <p class="hero-bio">Strategic Business Analyst at <strong>Société Générale</strong> with 3+ years delivering AI-driven process improvement, cross-border stakeholder management, and data-led insights across 4 countries. IBM-certified in Business Analytics. MBA in Information Systems &amp; Finance.</p>
-    <div class="ctas">
-      <a href="#experience" class="btn-dark">View My Work</a>
-      <a href="mailto:sibimohan0211@gmail.com" class="btn-ghost">Contact Me</a>
+  <div class="hl">
+    <div class="etag">Open to Business Analyst Roles</div>
+    <h1 class="hname">Sibi<br><strong>M.</strong></h1>
+    <p class="hrole">Business Analyst &nbsp;·&nbsp; AML &amp; Financial Services &nbsp;·&nbsp; IBM Certified</p>
+    <div class="hrule"></div>
+    <p class="hbio">Strategic Business Analyst at <strong>Société Générale</strong> with 3+ years delivering AI-driven process improvement, cross-border stakeholder management, and data-led insights across 4 countries. IBM-certified in Business Analytics. MBA in Information Systems.</p>
+    <div class="hctas">
+      <a href="#experience" class="btn-ink">View My Work</a>
+      <a href="mailto:sibimohan0211@gmail.com" class="btn-bdr">Contact Me</a>
     </div>
   </div>
-  <div class="hero-right rr">
-    <div class="photo-wrap">
-      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAYGBgYHBgcICAcKCwoLCg8ODAwODxYQERAREBYiFRkVFRkVIh4kHhweJB42KiYmKjY+NDI0PkxERExfWl98fKcBBgYGBgcGBwgIBwoLCgsKDw4MDA4PFhAREBEQFiIVGRUVGRUiHiQeHB4kHjYqJiYqNj40MjQ+TERETF9aX3x8p//CABEIASwBLAMBIgACEQEDEQH/xAAwAAEAAgMBAQAAAAAAAAAAAAAAAQIEBQYDBwEBAQEBAAAAAAAAAAAAAAAAAAECA//aAAwDAQACEAMQAAAC6oBAlAlAlAlAlAlAlAlAlAlAlAlAlAlAlAlWwABEgAAAAAAAAAAAAAAAVsAAAAAAADEjJ8dPzp2ThIs73x4yD6J6/Ock71x/uvUtRtSwAAAK2rYAAAAAAROAYvMYnil6Lk+loWJ9fXNxfPb+01oZ3+qKbPQbbeO6mtgAACtq2AAAAAAHF9pw0avYYu4zvWXz/XO8fL9fVbWVI858JZpFpdBlXwOvD6H7ara6yAABW1bAAAAAADmul5853Y+fljeV76r0zvde3P58uznxx6ysbV0TY1xIMvV7Hzud9tsHO6cwAAK2rYAAAAAAprI0mN2x8m2N6++b6zXl5ZnielMvwzrywNw3jWRnRLjei2sdN78tv94yhrIAFbVsAAAAAAa3RdPynLr6W8Zms/3wcvO/Hz8cROhxMLxs23vhZC1x3gkq+WsbDoND0lB05AAVtWwAAAAAA5Tq65vEX2Gtzq2HmRNYmymi+tJi3X32mEx70UlTToNZbeJ1kLAAK2rYAAAAAARMGLx3b8pGBFvCXMytTaXZemnuZnh5TWS8xk9do99ZaYmwAACtq2AAAAAAEY3Pm3wuc6uuc8up0ONYc3tnXlGZUxr+tkp733Nefnl8v0x3bjejjPAABW1bAABFS7V6lOpw+Mx66fS4NSYQt+w4/q0zfTx9F1uu6jSY3jzi2zrIy43Os+KY3ivL9ZxaeEwNlu+SH0T0+c7M7NpNrHpatlAA0XM7/mrPSkACK2gTMLPTczuE6GL+a6/muy0ZrrUoenTU2Ba3l6mJx2/59AUiQkkSgze7+bfSYBQOa5vpObQKRJYml0BYzMP1O1ldac50XFJbyyPCOsz+d6KohVeX19qoJSCFmRAK/Sfm30mAUDmub6PnECgK2VWwItWU7HM024XH4zsOTPfzvY9up5bpy2s2nMrqoEkEIsCElElfpPzb6TAKBy/O9HzSXQoFmBJRKgbroeQ6wxeW6bnD0tWD36flOsLcV1fHCaykxMAAgmYkr9J+bfSYBQOZ5fqOXT0VmpQJmsqmBISex47pljR7XViZqR2XHdcavm9tqQSkIkEAEzWSn0v5l9NlAA5rlu20xob7qxpG8Jo53Y0kbwaVuxpNxf3rHwt5jy6m22rWr6PC2By+Ju4TTN1BpZ3Q0jdDSxu0aO26VofpvHdjKAAAAAAAAAAAAAAAAAAAB//EAAL/2gAMAwEAAgADAAAAIQAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAABjuTbRBAAAAAAAAAAAFBeqJxloqAAAAAAAAAAEvUdbnTKIAAAAAAAAAABOHFnBThgAAAAAAAAAAOPggr0wh7QAAAAAAAAAF9GksdGQwAAAAAAAAAAB79Y6djyCAAAAAAAAAAEPd/wDPSxigAAAAAAAAAALh57mc8AIAAAAAAwe3UT/ozFGYv8uUEAABUMl2SPKHSuI9zDPeMAAsFB2jDhn6cQDkyMMsAAMEETQ13FQ0QwCgUusACs3A3wCcTyl01F2UOMADs02xy1aBQlBG0X0uoAATaMPsfkpThUWH39UAAAAAAAAAAAAAAAAAAAAD/8QAAv/aAAwDAQACAAMAAAAQ80888888888888888088c888888888888888c8888888+6zjb28888888888884Fdw5OSwc8888888888uaOZu/z6c88888888884DK9WaR/c8888888888rvKFqEtrk8888888888VyJplvr1h8888888888ofmf09m7488888888888PyJP9/bc8888888888o+tgxjWHw8888888xZ58/K/6naz1J57888fd3pchbBlZG1iix/wD/ADz/APoZcO20Xx7Wbind388X/F0Ipv8AGbVEgihzX/PDSfLXGEIXd+L00x7V/PHRTSJAdN7yj266w7XPPGnH70+5c+aZeTZWxfvPPPPPPPPPPPPPPPPPPPP/xAAuEQABAwIEBQMCBwAAAAAAAAABAAIRAyEEMUFREBIgMGETcZEigRQkM0BDUKH/2gAIAQIBAT8A/rCULqPK5VCg7d0oDUoEbpzhujiGjMo4pul1TxQJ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" alt="Sibi M — Business Analyst Chennai" width="290" height="370"/>
-      <div class="photo-badge">
-        <span class="photo-badge-n">3+</span>
-        <span class="photo-badge-l">Years at<br>Société Générale</span>
-      </div>
+  <div class="hr">
+    <div class="pframe">
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAYGBgYHBgcICAcKCwoLCg8ODAwODxYQERAREBYiFRkVFRkVIh4kHhweJB42KiYmKjY+NDI0PkxERExfWl98fKcBBgYGBgcGBwgIBwoLCgsKDw4MDA4PFhAREBEQFiIVGRUVGRUiHiQeHB4kHjYqJiYqNj40MjQ+TERETF9aX3x8p//CABEIASwBLAMBIgACEQEDEQH/xAAwAAEAAgMBAQAAAAAAAAAAAAAAAQIEBQYDBwEBAQEBAAAAAAAAAAAAAAAAAAECA//aAAwDAQACEAMQAAAC6oBAlAlAlAlAlAlAlAlAlAlAlAlAlAlAlAlWwABEgAAAAAAAAAAAAAAAVsAAAAAAADEjJ8dPzp2ThIs73x4yD6J6/Ock71x/uvUtRtSwAAAK2rYAAAAAAROAYvMYnil6Lk+loWJ9fXNxfPb+01oZ3+qKbPQbbeO6mtgAACtq2AAAAAAHF9pw0avYYu4zvWXz/XO8fL9fVbWVI858JZpFpdBlXwOvD6H7ara6yAABW1bAAAAAADmul5853Y+fljeV76r0zvde3P58uznxx6ysbV0TY1xIMvV7Hzud9tsHO6cwAAK2rYAAAAAAprI0mN2x8m2N6++b6zXl5ZnielMvwzrywNw3jWRnRLjei2sdN78tv94yhrIAFbVsAAAAAAa3RdPynLr6W8Zms/3wcvO/Hz8cROhxMLxs23vhZC1x3gkq+WsbDoND0lB05AAVtWwAAAAAA5Tq65vEX2Gtzq2HmRNYmymi+tJi3X32mEx70UlTToNZbeJ1kLAAK2rYAAAAAARMGLx3b8pGBFvCXMytTaXZemnuZnh5TWS8xk9do99ZaYmwAACtq2AAAAAAEY3Pm3wuc6uuc8up0ONYc3tnXlGZUxr+tkp733Nefnl8v0x3bjejjPAABW1bAABFS7V6lOpw+Mx66fS4NSYQt+w4/q0zfTx9F1uu6jSY3jzi2zrIy43Os+KY3ivL9ZxaeEwNlu+SH0T0+c7M7NpNrHpatlAA0XM7/mrPSkACK2gTMLPTczuE6GL+a6/muy0ZrrUoenTU2Ba3l6mJx2/59AUiQkkSgze7+bfSYBQOa5vpObQKRJYml0BYzMP1O1ldac50XFJbyyPCOsz+d6KohVeX19qoJSCFmRAK/Sfm30mAUDmub6PnECgK2VWwItWU7HM024XH4zsOTPfzvY9up5bpy2s2nMrqoEkEIsCElElfpPzb6TAKBy/O9HzSXQoFmBJRKgbroeQ6wxeW6bnD0tWD36flOsLcV1fHCaykxMAAgmYkr9J+bfSYBQOZ5fqOXT0VmpQJmsqmBISex47pljR7XViZqR2XHdcavm9tqQSkIkEAEzWSn0v5l9NlAA5rlu20xob7qxpG8Jo53Y0kbwaVuxpNxf3rHwt5jy6m22rWr6PC2By+Ju4TTN1BpZ3Q0jdDSxu0aO26VofpvHdjKAAAAAAAAAAAAAAAAAAAB//EAAL/2gAMAwEAAgADAAAAIQAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAABjuTbRBAAAAAAAAAAAFBeqJxloqAAAAAAAAAAEvUdbnTKIAAAAAAAAAABOHFnBThgAAAAAAAAAAOPggr0wh7QAAAAAAAAAF9GksdGQwAAAAAAAAAAB79Y6djyCAAAAAAAAAAEPd/wDPSxigAAAAAAAAAALh57mc8AIAAAAAAwe3UT/ozFGYv8uUEAABUMl2SPKHSuI9zDPeMAAsFB2jDhn6cQDkyMMsAAMEETQ13FQ0QwCgUusACs3A3wCcTyl01F2UOMADs02xy1aBQlBG0X0uoAATaMPsfkpThUWH39UAAAAAAAAAAAAAAAAAAAAD/8QAAv/aAAwDAQACAAMAAAAQ80888888888888888088c888888888888888c8888888+6zjb28888888888884Fdw5OSwc8888888888uaOZu/z6c88888888884DK9WaR/c8888888888rvKFqEtrk8888888888VyJplvr1h8888888888ofmf09m7488888888888PyJP9/bc8888888888o+tgxjWHw8888888xZ58/K/6naz1J57888fd3pchbBlZG1iix/wD/ADz/APoZcO20Xx7Wbind388X/F0Ipv8AGbVEgihzX/PDSfLXGEIXd+L00x7V/PHRTSJAdN7yj266w7XPPGnH70+5c+aZeTZWxfvPPPPPPPPPPPPPPPPPPPP/xAAuEQABAwIEBQMCBwAAAAAAAAABAAIRAyEEMUFREBIgMGETcZEigRQkM0BDUKH/2gAIAQIBAT8A/rCULqPK5VCg7d0oDUoEbpzhujiGjMo4pul1TxQJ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" alt="Sibi M – Business Analyst Chennai" width="280" height="360"/>
+      <div class="pbadge"><strong>3+</strong><span>Years at<br>Société Générale</span></div>
     </div>
   </div>
 </div>
-
-<!-- METRICS -->
 <div class="metrics">
-  <div class="metric rv"><span class="metric-n">120+</span><span class="metric-l">Alerts Analysed / Month</span></div>
-  <div class="metric rv" style="transition-delay:.1s"><span class="metric-n">100%</span><span class="metric-l">Quality Compliance Rate</span></div>
-  <div class="metric rv" style="transition-delay:.2s"><span class="metric-n">15%</span><span class="metric-l">Project Success Uplift</span></div>
-  <div class="metric rv" style="transition-delay:.3s"><span class="metric-n">4</span><span class="metric-l">Countries Collaborated</span></div>
+  <div class="met"><span class="mnum">120+</span><span class="mlbl">Alerts / Month</span></div>
+  <div class="met"><span class="mnum">100%</span><span class="mlbl">Quality Compliance</span></div>
+  <div class="met"><span class="mnum">15%</span><span class="mlbl">Project Success Uplift</span></div>
+  <div class="met"><span class="mnum">4</span><span class="mlbl">Countries Collaborated</span></div>
 </div>
-
-<!-- ABOUT -->
-<section id="about" class="about-sec">
-  <div class="eyebrow rv">Professional Summary</div>
-  <h2 class="sec-title rv">Bridging <em>Compliance Intelligence</em> With Business Strategy</h2>
-  <div class="about-grid">
-    <div class="about-text rl">
-      <p>I am a <strong>strategic Business Analyst</strong> with nearly 3 years at Société Générale, where I deploy AI-enhanced workflows in Anti-Money Laundering (AML) compliance. My work spans structured <strong>requirements elicitation</strong>, stakeholder workshops, process re-engineering, and building Power BI dashboards that convert complex data into executive decisions.</p>
-      <p>Though my current title is Analyst within AML operations, I consistently function as a Business Analyst — running gap analyses, creating BRD/FRD documentation, managing cross-border stakeholders across Netherlands, Hong Kong, Italy, and the UK, and leading AI implementation projects end-to-end in an <strong>Agile Scrum</strong> environment.</p>
-      <p>I hold an MBA in Information Systems &amp; Finance and an <strong>IBM-Certified Business Analytics</strong> qualification (2024). I am actively seeking a dedicated Business Analyst or Senior BA role where my rare combination of domain expertise, data fluency, and delivery track record can drive measurable transformation.</p>
+<section id="about" class="about">
+  <div class="eye rv">Professional Summary</div>
+  <h2 class="sttl rv">From <em>Financial Crime Detection</em> to Business Analysis</h2>
+  <p class="ssub rv">3+ years at Société Générale in AML Transaction Monitoring — now making a focused, qualification-backed transition into Business Analysis.</p>
+  <div class="agrid">
+    <div class="atxt rl">
+      <p>I am a results-driven <strong>AML Transaction Monitoring professional</strong> with 3+ years at Société Générale, specialising in financial crime detection, KYC due diligence, and regulatory compliance within a global banking environment. I evaluate complex transaction alerts, conduct KYC reviews for high-net-worth and institutional clients, and ensure adherence to international AML frameworks.</p>
+      <p>I am now making a focused transition into <strong>Business Analysis</strong>, backed by an MBA in Finance &amp; Information Systems, an IBM-Certified Business Analytics qualification, and a Business Analysis Specialisation from the University of Virginia. I also hold practical experience building <strong>application prototypes using Claude AI</strong>, enabling rapid visualisation of business requirements and process flows.</p>
+      <p>My deep understanding of AML and KYC workflows, compliance data, and financial services operations provides a strong domain foundation for BA roles in <strong>banking and FinTech</strong>. I am actively seeking a formal Business Analyst position where I can apply my qualifications, domain knowledge, and analytical mindset.</p>
     </div>
     <div class="pillars rr">
-      <div class="pillar"><span class="p-icon">🎯</span><h4>Financial Services Domain Expertise</h4><p>Deep knowledge of AML, regulatory compliance, and financial risk — a strong differentiator for FSI, FinTech, and banking BA roles.</p></div>
-      <div class="pillar"><span class="p-icon">📊</span><h4>Data Analytics &amp; Automation</h4><p>Power BI, SQL, SAS Viya/9.4, Advanced Excel &amp; VBA — turning raw data into actionable dashboards and executive insights.</p></div>
-      <div class="pillar"><span class="p-icon">🤖</span><h4>Applied AI &amp; Digital Transformation</h4><p>Delivered production AI enhancements improving AML detection — real deployed solutions with measurable business outcomes.</p></div>
-      <div class="pillar"><span class="p-icon">🌍</span><h4>Cross-Functional Stakeholder Management</h4><p>Aligned teams across Netherlands, Hong Kong, Italy, and the UK — proven cross-cultural communication and change management.</p></div>
+      <div class="pil"><span class="pico">🏦</span><h4>AML &amp; KYC Domain Expertise</h4><p>Deep knowledge of transaction monitoring, KYC due diligence, EDD, FATF guidelines, and SAR documentation — a rare differentiator for BA roles in financial services.</p></div>
+      <div class="pil"><span class="pico">📊</span><h4>Data Analytics &amp; Reporting</h4><p>Power BI, Advanced Excel &amp; VBA, SQL/MySQL — turning compliance data into actionable dashboards and executive insights.</p></div>
+      <div class="pil"><span class="pico">🤖</span><h4>AI Prototyping with Claude AI</h4><p>Independently built functional application prototypes using Claude AI to visualise process improvement concepts and communicate requirements to stakeholders.</p></div>
+      <div class="pil"><span class="pico">🌍</span><h4>Global Stakeholder Management</h4><p>Central point of contact for cross-functional teams across UK, Hong Kong, Italy, and Netherlands — achieving 100% of production targets.</p></div>
     </div>
   </div>
 </section>
-
+<div class="kwstrip">
+  <div class="kwlbl">Key Skills &amp; Technologies</div>
+  <div class="kwtags">
+    <span class="kwtag">Business Analysis</span><span class="kwtag">Requirements Elicitation</span><span class="kwtag">BRD / FRD</span><span class="kwtag">Gap Analysis</span><span class="kwtag">Process Mapping</span><span class="kwtag">UAT</span><span class="kwtag">Stakeholder Workshops</span><span class="kwtag">KPI Reporting</span><span class="kwtag">Power BI</span><span class="kwtag">Advanced Excel &amp; VBA</span><span class="kwtag">SQL / MySQL</span><span class="kwtag">Data Visualisation</span><span class="kwtag">Reporting Automation</span><span class="kwtag">AML Transaction Monitoring</span><span class="kwtag">KYC Due Diligence</span><span class="kwtag">EDD</span><span class="kwtag">Financial Crime Detection</span><span class="kwtag">Regulatory Compliance</span><span class="kwtag">Risk Mitigation</span><span class="kwtag">JIRA</span><span class="kwtag">Claude AI Prototyping</span><span class="kwtag">Digital Transformation</span><span class="kwtag">Stakeholder Management</span><span class="kwtag">Executive Presentation</span><span class="kwtag">Cross-Cultural Communication</span>
+  </div>
+</div>
 <hr class="div"/>
-
-<!-- EXPERIENCE -->
-<section id="experience" class="exp-sec">
-  <div class="eyebrow rv">Work Experience</div>
-  <h2 class="sec-title rv">Professional <em>Experience</em></h2>
-
-  <div class="exp-block rv">
-    <div class="exp-side">
-      <div class="exp-co">Société<br>Générale</div>
-      <div class="exp-period">May 2023 – Present</div>
-      <div class="exp-city">Chennai, India</div>
-      <div class="exp-hr"></div>
-      <div class="exp-role">Analyst<br>AML &amp; Business Process</div>
+<section id="experience" class="expsec">
+  <div class="eye rv">Work Experience</div>
+  <h2 class="sttl rv">Professional <em>Experience</em></h2>
+  <div class="expblk rv">
+    <div class="expsb">
+      <div class="expco">Société<br>Générale</div>
+      <div class="expbdg">May 2023 – Present</div>
+      <div class="exploc">Chennai, India · Full-Time</div>
+      <div class="exprule"></div>
+      <div class="exprole">Analyst — AML &amp; Compliance<br>(BA-Focused Role)</div>
     </div>
-    <div class="exp-body">
-      <p class="exp-lead">Operating at the intersection of <strong>financial data analysis, regulatory compliance, and digital transformation</strong> — performing full business analysis functions including requirements elicitation, process mapping, stakeholder management across four countries, UAT coordination, and AI-led improvement delivery in an Agile Scrum environment.</p>
-      <ul class="bullets">
-        <li>Spearheaded <strong>AI-based process enhancements</strong> in AML transaction monitoring — requirements gathering, business case development, UAT coordination, and post-deployment monitoring — improving detection accuracy and compliance efficiency.</li>
-        <li>Conducted structured analysis of <strong>120+ financial transaction alerts per month</strong>, performing risk assessment, root-cause analysis, and documenting findings to 100% quality compliance standard.</li>
-        <li>Developed and presented <strong>risk mitigation strategies and process improvement recommendations</strong> to senior stakeholders, translating data-driven analysis into actionable decisions that reduced compliance violations.</li>
-        <li>Managed <strong>cross-functional stakeholder relationships</strong> across Netherlands, Hong Kong, Italy, and the UK — facilitating requirements workshops, aligning on regulatory standards, and delivering 100% production outcomes.</li>
-        <li>Led <strong>process re-engineering and UX enhancement</strong> initiatives that streamlined AML workflows, contributing to a 15% rise in project success rates.</li>
-        <li>Designed and deployed <strong>Advanced Excel VBA automation</strong> for data-load processes, reducing manual effort and improving reporting accuracy and system performance.</li>
-        <li>Built and maintained <strong>Power BI dashboards</strong> for operational KPI tracking and executive reporting, enabling data-driven decision-making at leadership level.</li>
+    <div class="expbd">
+      <p class="expintro">Evaluating complex transaction alerts, conducting KYC reviews for <strong>high-net-worth and institutional clients</strong>, and ensuring adherence to international AML frameworks in a global banking environment. Acting as central point of contact across four countries, maintaining 100% quality and accuracy standards.</p>
+      <ul class="expbul">
+        <li><strong>Risk Analysis &amp; Mitigation:</strong> Evaluated 120+ monthly financial transaction alerts for high-net-worth and institutional clients, maintaining a 100% quality and accuracy score in alignment with global regulatory standards.</li>
+        <li><strong>KYC &amp; Customer Due Diligence:</strong> Conducted thorough KYC reviews and enhanced due diligence (EDD) for complex entity structures, ensuring full compliance with FATF guidelines and internal AML policies.</li>
+        <li><strong>Suspicious Activity Investigation:</strong> Conducted in-depth investigation of complex transaction patterns, applying typology knowledge to identify layering, structuring, and placement indicators, producing well-evidenced SAR-ready documentation.</li>
+        <li><strong>Global Stakeholder Collaboration:</strong> Acted as central point of contact for cross-functional teams in the UK, Hong Kong, Italy, and Netherlands — ensuring seamless KYC/AML data flow and achieving 100% of production targets.</li>
+        <li><strong>Strategic Risk Management:</strong> Designed and executed robust risk mitigation frameworks that measurably decreased compliance violations and streamlined onboarding of complex entity structures.</li>
+        <li><strong>Mentorship &amp; Quality Control:</strong> Provided technical guidance to junior team members on evolving AML regulations, serving as escalation point for complex due diligence cases.</li>
+        <li><strong>AI-Powered Prototyping:</strong> Leveraged Claude AI to independently build and present functional application prototypes for process improvement concepts, translating operational insights into visualised solutions for stakeholder review.</li>
+        <li><strong>Regulatory Excellence:</strong> Achieved Excellent rating in De Nederlandsche Bank (DNB) Regulatory Audit 2024, validating quality standards and regulatory precision across cross-border compliance operations.</li>
       </ul>
-      <div class="tags">
-        <span class="tag">Business Requirements</span><span class="tag">Process Re-engineering</span><span class="tag">Power BI</span><span class="tag">AI Implementation</span><span class="tag">Stakeholder Management</span><span class="tag">Agile · JIRA</span><span class="tag">VBA Automation</span><span class="tag">Risk Analysis</span><span class="tag">AML / Compliance</span><span class="tag">UAT</span><span class="tag">BRD / FRD</span><span class="tag">SQL</span>
+      <div class="exptags">
+        <span class="exptag">AML Transaction Monitoring</span><span class="exptag">KYC Due Diligence</span><span class="exptag">EDD</span><span class="exptag">FATF Compliance</span><span class="exptag">SAR Documentation</span><span class="exptag">Risk Mitigation</span><span class="exptag">Global Stakeholders</span><span class="exptag">Claude AI Prototyping</span><span class="exptag">Power BI</span><span class="exptag">Excel &amp; VBA</span><span class="exptag">DNB Audit</span><span class="exptag">Quality Control</span>
       </div>
     </div>
   </div>
-
-  <div class="exp-block rv" style="transition-delay:.1s">
-    <div class="exp-side">
-      <div class="exp-co">Oriental<br>Stocks</div>
-      <div class="exp-period">May – Jun 2022</div>
-      <div class="exp-city">Chennai, India</div>
-      <div class="exp-hr"></div>
-      <div class="exp-role">Equity Analyst Intern</div>
+  <div class="expblk rv">
+    <div class="expsb">
+      <div class="expco">Oriental<br>Stocks</div>
+      <div class="expbdg">May – Jun 2022</div>
+      <div class="exploc">Chennai, India · Internship</div>
+      <div class="exprule"></div>
+      <div class="exprole">Equity Analyst Intern</div>
     </div>
-    <div class="exp-body">
-      <ul class="bullets">
+    <div class="expbd">
+      <ul class="expbul">
         <li>Conducted <strong>industry and company research</strong> to identify growth opportunities, delivering structured investment analysis and actionable recommendations to senior analysts.</li>
-        <li>Collected, cleaned, and interpreted <strong>company financial data</strong>, building analytical rigour and structured data-interpretation skills core to business analysis practice.</li>
+        <li>Collected, cleaned, and interpreted <strong>company financial data</strong>, building the analytical rigour and structured data-interpretation skills that underpin effective business analysis.</li>
       </ul>
-      <div class="tags">
-        <span class="tag">Market Research</span><span class="tag">Financial Analysis</span><span class="tag">Data Interpretation</span><span class="tag">Reporting</span>
+      <div class="exptags">
+        <span class="exptag">Market Research</span><span class="exptag">Financial Analysis</span><span class="exptag">Data Interpretation</span><span class="exptag">Reporting</span>
+      </div>
+    </div>
+  </div>
+  <div class="expblk rv">
+    <div class="expsb">
+      <div class="expco">Giottus</div>
+      <div class="expbdg">May 2022 – Jul 2023</div>
+      <div class="exploc">Chennai, India · Internship</div>
+      <div class="exprule"></div>
+      <div class="exprole">Banking Operations Intern</div>
+    </div>
+    <div class="expbd">
+      <ul class="expbul">
+        <li>Supported banking and financial operations, gaining practical exposure to <strong>transaction workflows, compliance processes, and operational reporting</strong>, reinforcing analytical and documentation skills transferable to BA roles.</li>
+      </ul>
+      <div class="exptags">
+        <span class="exptag">Banking Operations</span><span class="exptag">Transaction Workflows</span><span class="exptag">Compliance</span><span class="exptag">Operational Reporting</span>
       </div>
     </div>
   </div>
 </section>
+<hr class="div"/>
+<section id="testimonials" class="testisec">
+  <div class="eye rv">LinkedIn Recommendations</div>
+  <h2 class="sttl rv">What <em>Colleagues Say</em></h2>
+  <p class="ssub rv">Recommendations from senior compliance leaders at Société Générale Amsterdam who worked directly with Sibi.</p>
+  <div class="testigrid">
+    <div class="testicard rv">
+      <span class="tq">"</span>
+      <p class="ttxt">I have worked with Sibi for a number of years now on TM alerts investigations. Not only does he display values such as high-quality work and responsiveness but also he is a great colleague to work with – always with a positive mindset and looking for solutions rather than problems. Despite being located very far away geographically, it has always felt seamless to work with Sibi thanks to his enthusiasm, professionalism and open-mindedness.</p>
+      <div class="tdiv"></div>
+      <div class="tauth">
+        <div class="tav">OK</div>
+        <div class="tinfo">
+          <span class="tname">Olga Kutnicka</span>
+          <span class="trole">Head of Compliance &amp; MLRO<br>Société Générale, Amsterdam</span>
+          <a class="tli" href="https://www.linkedin.com/in/olga-kutnicka-1313b438/" target="_blank" rel="noopener"><span class="tli-ico">in</span> View Profile</a>
+        </div>
+      </div>
+    </div>
+    <div class="testicard rv" style="transition-delay:.1s">
+      <span class="tq">"</span>
+      <p class="ttxt">I had the pleasure of working with Sibi on AML investigations at Société Générale. He consistently demonstrated reliability, responsiveness, and a positive attitude. Sibi was always open to feedback and collaboration, making it easy and enjoyable to work with him. Thank you, Sibi.</p>
+      <div class="tdiv"></div>
+      <div class="tauth">
+        <div class="tav">BZ</div>
+        <div class="tinfo">
+          <span class="tname">Baiba Zvejniece</span>
+          <span class="trole">KYC Manager &amp; Compliance Officer<br>SFI Markets · Ex-Société Générale</span>
+          <a class="tli" href="https://www.linkedin.com/in/baiba-zvejniece-3a982b77/" target="_blank" rel="noopener"><span class="tli-ico">in</span> View Profile</a>
+        </div>
+      </div>
+    </div>
+    <div class="testicard rv" style="transition-delay:.2s">
+      <span class="tq">"</span>
+      <p class="ttxt">Sibi delivers high-quality work and demonstrates great attention to detail. His professionalism and communication skills make him easy to work with. His reliability and availability make him a valuable member of the team.</p>
+      <div class="tdiv"></div>
+      <div class="tauth">
+        <div class="tav">LL</div>
+        <div class="tinfo">
+          <span class="tname">Lola Laffont</span>
+          <span class="trole">Compliance Officer | CAMS<br>Société Générale CIB (SGCIB)</span>
+          <a class="tli" href="https://www.linkedin.com/in/lola-laffont-5a05041a7/" target="_blank" rel="noopener"><span class="tli-ico">in</span> View Profile</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
 <hr class="div"/>
-
-<!-- SKILLS -->
-<section id="skills" class="skills-sec">
-  <div class="eyebrow rv">Core Competencies</div>
-  <h2 class="sec-title rv">Skills &amp; <em>Technical Proficiency</em></h2>
-  <div class="skills-grid">
-    <div class="sk-card rv" style="transition-delay:.05s">
-      <span class="sk-icon">📋</span>
-      <h3>Business Analysis</h3>
-      <div class="sk-list">
-        <div class="sk-row"><div class="sk-top"><span>Requirements Elicitation / BRD / FRD</span><span>90%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".90"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>Process Mapping &amp; Gap Analysis</span><span>88%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".88"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>Stakeholder Workshops</span><span>87%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".87"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>KPI Tracking &amp; Executive Reporting</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".85"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>Change Management</span><span>80%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".80"></div></div></div>
+<section id="skills" class="skisec">
+  <div class="eye rv">Core Competencies</div>
+  <h2 class="sttl rv">Skills &amp; <em>Technical Proficiency</em></h2>
+  <div class="skigrid">
+    <div class="skicard rv">
+      <span class="skiico">📋</span><h3>Business Analysis</h3>
+      <div class="sklist">
+        <div class="skirow"><div class="ktop"><span>Requirements Elicitation / BRD / FRD</span><span>88%</span></div><div class="kbar"><div class="kfill" data-w=".88"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>Gap Analysis &amp; Process Mapping</span><span>86%</span></div><div class="kbar"><div class="kfill" data-w=".86"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>UAT &amp; Stakeholder Workshops</span><span>85%</span></div><div class="kbar"><div class="kfill" data-w=".85"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>KPI Reporting</span><span>84%</span></div><div class="kbar"><div class="kfill" data-w=".84"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>Claude AI Prototyping</span><span>82%</span></div><div class="kbar"><div class="kfill" data-w=".82"></div></div></div>
       </div>
     </div>
-    <div class="sk-card rv" style="transition-delay:.12s">
-      <span class="sk-icon">📊</span>
-      <h3>Data Analytics &amp; Tools</h3>
-      <div class="sk-list">
-        <div class="sk-row"><div class="sk-top"><span>Advanced Excel &amp; VBA Macros</span><span>92%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".92"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>Power BI Dashboards</span><span>88%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".88"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>SQL / MySQL</span><span>80%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".80"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>SAS Viya / SAS 9.4</span><span>78%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".78"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>Reporting Automation</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".85"></div></div></div>
+    <div class="skicard rv">
+      <span class="skiico">📊</span><h3>Data &amp; Analytics</h3>
+      <div class="sklist">
+        <div class="skirow"><div class="ktop"><span>Advanced Excel &amp; VBA / Macros</span><span>92%</span></div><div class="kbar"><div class="kfill" data-w=".92"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>Power BI &amp; Data Visualisation</span><span>88%</span></div><div class="kbar"><div class="kfill" data-w=".88"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>SQL / MySQL</span><span>80%</span></div><div class="kbar"><div class="kfill" data-w=".80"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>Reporting Automation</span><span>85%</span></div><div class="kbar"><div class="kfill" data-w=".85"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>MS Office Suite</span><span>90%</span></div><div class="kbar"><div class="kfill" data-w=".90"></div></div></div>
       </div>
     </div>
-    <div class="sk-card rv" style="transition-delay:.2s">
-      <span class="sk-icon">🚀</span>
-      <h3>Project Management &amp; AI</h3>
-      <div class="sk-list">
-        <div class="sk-row"><div class="sk-top"><span>Agile Scrum &amp; JIRA</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".85"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>AI-Driven Process Design</span><span>83%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".83"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>Risk Management &amp; Mitigation</span><span>90%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".90"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>End-to-End Project Delivery</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".85"></div></div></div>
-        <div class="sk-row"><div class="sk-top"><span>UAT &amp; Test Case Development</span><span>83%</span></div><div class="sk-bar"><div class="sk-fill" data-w=".83"></div></div></div>
+    <div class="skicard rv">
+      <span class="skiico">🏦</span><h3>Domain &amp; Compliance</h3>
+      <div class="sklist">
+        <div class="skirow"><div class="ktop"><span>AML Transaction Monitoring</span><span>95%</span></div><div class="kbar"><div class="kfill" data-w=".95"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>KYC &amp; EDD</span><span>93%</span></div><div class="kbar"><div class="kfill" data-w=".93"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>Financial Crime Detection</span><span>92%</span></div><div class="kbar"><div class="kfill" data-w=".92"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>Regulatory Compliance (FATF)</span><span>91%</span></div><div class="kbar"><div class="kfill" data-w=".91"></div></div></div>
+        <div class="skirow"><div class="ktop"><span>Risk Mitigation</span><span>90%</span></div><div class="kbar"><div class="kfill" data-w=".90"></div></div></div>
       </div>
     </div>
   </div>
 </section>
-
 <hr class="div"/>
-
-<!-- CREDENTIALS -->
-<section id="credentials" class="cred-sec">
-  <div class="eyebrow rv">Credentials</div>
-  <h2 class="sec-title rv">Education &amp; <em>Certifications</em></h2>
-  <div class="cred-grid">
+<section id="credentials" class="credsec">
+  <div class="eye rv">Credentials</div>
+  <h2 class="sttl rv">Education &amp; <em>Certifications</em></h2>
+  <div class="credgrid">
     <div class="rl">
-      <div class="cred-head">Professional Certifications</div>
-      <div class="cert-list">
-        <div class="cert-row"><div class="cert-dot"></div><div><h4>Business Analytics Program — IBM Certified</h4><p>Learnbay · 2024</p></div></div>
-        <div class="cert-row"><div class="cert-dot"></div><div><h4>Business Analysis Specialization</h4><p>Coursera · University of Virginia · 2023</p></div></div>
-        <div class="cert-row"><div class="cert-dot"></div><div><h4>Data Analysis for Business</h4><p>Coursera · University of Colorado Boulder · 2023</p></div></div>
-        <div class="cert-row"><div class="cert-dot"></div><div><h4>Digital Transformation</h4><p>Coursera · University of Virginia · 2023</p></div></div>
+      <div class="credh">Professional Certifications</div>
+      <div class="certlist">
+        <div class="certrow"><div class="cdot"></div><div><h4>Business Analytics Program — IBM Certified</h4><p>Learnbay · 2024</p></div></div>
+        <div class="certrow"><div class="cdot"></div><div><h4>Business Analysis Specialization</h4><p>Coursera · University of Virginia · 2023</p></div></div>
+        <div class="certrow"><div class="cdot"></div><div><h4>Data Analysis for Business</h4><p>Coursera · University of Colorado Boulder · 2023</p></div></div>
+        <div class="certrow"><div class="cdot"></div><div><h4>Digital Transformation</h4><p>Coursera · University of Virginia · 2023</p></div></div>
       </div>
     </div>
     <div class="rr">
-      <div class="cred-head">Academic Education</div>
-      <div class="edu-list">
-        <div class="edu-item"><div class="edu-yr">2021 – 2023</div><h4>MBA — Information Systems &amp; Finance</h4><p>St Joseph's Institute of Management, Tiruchirappalli</p></div>
-        <div class="edu-item"><div class="edu-yr">2016 – 2020</div><h4>B.Tech — Electronics &amp; Communication Engineering</h4><p>Karunya Institute of Technology &amp; Sciences, Coimbatore</p></div>
+      <div class="credh">Academic Education</div>
+      <div class="edulist">
+        <div class="eduitem"><div class="eduyr">2021 – 2023</div><h4>MBA — Information Systems &amp; Finance</h4><p>St Joseph's Institute of Management, Tiruchirappalli</p></div>
+        <div class="eduitem"><div class="eduyr">2016 – 2020</div><h4>B.Tech — Electronics &amp; Communication Engineering</h4><p>Karunya Institute of Technology &amp; Sciences, Coimbatore</p></div>
+      </div>
+      <div style="margin-top:28px;">
+        <div class="credh" style="margin-bottom:14px;">Languages</div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <div style="padding:10px 18px;border:1px solid var(--bdr);background:var(--surf);font-size:.83rem;font-weight:400;color:var(--ink);"><span style="font-size:.63rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:3px;">English</span>Expert — Read, Write, Speak</div>
+          <div style="padding:10px 18px;border:1px solid var(--bdr);background:var(--surf);font-size:.83rem;font-weight:400;color:var(--ink);"><span style="font-size:.63rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:3px;">Tamil</span>Native</div>
+        </div>
       </div>
     </div>
   </div>
 </section>
-
 <hr class="div"/>
-
-<!-- ACHIEVEMENTS -->
-<section id="achievements" class="ach-sec">
-  <div class="eyebrow rv">Achievements</div>
-  <h2 class="sec-title rv">Recognition &amp; <em>Key Accomplishments</em></h2>
-  <div class="ach-grid">
-    <div class="ach-card rv" data-n="01"><span class="ach-ico">🏆</span><h4>DNB Regulatory Audit — Excellent Rating (2024)</h4><p>Achieved an excellent rating in the De Nederlandsche Bank Regulatory Audit for Netherlands as an L1 Analyst — demonstrating regulatory precision and quality standards expected of high-performing Business Analysts in financial services.</p></div>
-    <div class="ach-card rv" data-n="02" style="transition-delay:.1s"><span class="ach-ico">🎖️</span><h4>Best Paper Presentation — ICSSR (2023)</h4><p>Received the Best Paper Presentation Award from the Indian Council of Social Science Research — demonstrating strong research methodology, analytical thinking, and structured communication skills.</p></div>
-    <div class="ach-card rv" data-n="03" style="transition-delay:.15s"><span class="ach-ico">✅</span><h4>100% Production Outcomes — Multi-Country Projects</h4><p>Consistently delivered 100% production outcomes on AML projects spanning four countries — reflecting rigorous requirements management, proactive risk mitigation, and end-to-end delivery ownership.</p></div>
-    <div class="ach-card rv" data-n="04" style="transition-delay:.2s"><span class="ach-ico">🤖</span><h4>Production AI Deployment in Regulated Environment</h4><p>Designed, tested, and delivered AI-based AML detection enhancements into a live regulated financial environment — measurably improving accuracy at scale.</p></div>
+<section id="achievements" class="achsec">
+  <div class="eye rv">Achievements</div>
+  <h2 class="sttl rv">Recognition &amp; <em>Key Accomplishments</em></h2>
+  <div class="achgrid">
+    <div class="achcard rv" data-n="01"><span class="aico">🏆</span><h4>DNB Regulatory Audit — Excellent Rating (2024)</h4><p>Achieved Excellent rating in the De Nederlandsche Bank (DNB) Regulatory Audit as L1 Analyst, demonstrating regulatory precision and quality standards across cross-border compliance operations.</p></div>
+    <div class="achcard rv" data-n="02"><span class="aico">✅</span><h4>100% Production Outcomes — 4 Countries</h4><p>Delivered 100% production outcomes across multi-country AML projects spanning Netherlands, Hong Kong, Italy, and UK, reflecting rigorous attention to detail and end-to-end delivery ownership.</p></div>
+    <div class="achcard rv" data-n="03"><span class="aico">🤖</span><h4>Production AI Contribution — AML Detection</h4><p>Contributed to AI-based AML detection enhancement in a live regulated financial environment, supporting improved detection accuracy at scale.</p></div>
+    <div class="achcard rv" data-n="04"><span class="aico">💼</span><h4>LinkedIn Recommendation — L2 Compliance Officer</h4><p>Received a formal LinkedIn recommendation from a Level 2 Compliance Officer at Société Générale, endorsing expertise in AML transaction monitoring, regulatory detail, and professional conduct in a global compliance environment.</p></div>
+    <div class="achcard rv" data-n="05"><span class="aico">🎖️</span><h4>Best Paper Presentation — ICSSR (2023)</h4><p>Recognised by the Indian Council of Social Science Research for research methodology, analytical thinking, and the ability to present complex findings to a critical expert audience.</p></div>
   </div>
 </section>
-
 <hr class="div"/>
-
-<!-- RECOMMENDATIONS -->
-<section id="testimonials" class="testi-sec">
-  <div class="eyebrow rv">LinkedIn Recommendations</div>
-  <h2 class="sec-title rv">What <em>Colleagues Say</em></h2>
-  <p class="sec-sub rv">Recommendations from senior compliance leaders at Société Générale Amsterdam who worked directly with Sibi.</p>
-  <div class="testi-grid" style="margin-top:56px;">
-
-    <div class="testi-card rv">
-      <span class="testi-q">&ldquo;</span>
-      <p class="testi-text">Not only does he display values such as high-quality work and responsiveness but also he is a great colleague to work with — always with a positive mindset and looking for solutions rather than problems. Despite being located very far away geographically, it has always felt seamless to work with Sibi thanks to his enthusiasm, professionalism and open-mindedness.</p>
-      <div class="testi-rule"></div>
-      <div class="testi-author">
-        <div class="testi-av">OK</div>
-        <div class="testi-info">
-          <span class="testi-name">Olga Kutnicka</span>
-          <span class="testi-role">Head of Compliance &amp; MLRO<br>Société Générale, Amsterdam</span>
-          <a class="testi-li" href="https://www.linkedin.com/in/olga-kutnicka-1313b438/" target="_blank" rel="noopener"><i class="testi-li-badge">in</i> View Profile</a>
-        </div>
-      </div>
+<section id="contact" class="consec">
+  <div class="eye rv">Get In Touch</div>
+  <h2 class="sttl rv">Open to <em>Business Analyst</em> Opportunities</h2>
+  <p class="ssub rv">Based in Chennai · Available for on-site, hybrid, and remote roles across India and globally.</p>
+  <div class="congrid">
+    <div class="conlinks rl">
+      <a class="clink" href="mailto:sibimohan0211@gmail.com"><div class="xico">✉️</div><div class="xmeta"><span>Email</span><strong>sibimohan0211@gmail.com</strong></div></a>
+      <a class="clink" href="tel:+917904003513"><div class="xico">📞</div><div class="xmeta"><span>Phone</span><strong>+91 79040 03513</strong></div></a>
+      <a class="clink" href="https://www.linkedin.com/in/sibimohan/" target="_blank" rel="noopener"><div class="xico">💼</div><div class="xmeta"><span>LinkedIn</span><strong>linkedin.com/in/sibimohan</strong></div></a>
+      <a class="clink" href="#"><div class="xico">📍</div><div class="xmeta"><span>Location</span><strong>Chennai, Tamil Nadu, India</strong></div></a>
     </div>
-
-    <div class="testi-card rv" style="transition-delay:.1s">
-      <span class="testi-q">&ldquo;</span>
-      <p class="testi-text">He consistently demonstrated reliability, responsiveness, and a positive attitude. Sibi was always open to feedback and collaboration, making it easy and enjoyable to work with him. Thank you, Sibi.</p>
-      <div class="testi-rule"></div>
-      <div class="testi-author">
-        <div class="testi-av">BZ</div>
-        <div class="testi-info">
-          <span class="testi-name">Baiba Zvejniece</span>
-          <span class="testi-role">KYC Manager &amp; Compliance Officer<br>SFI Markets, Amsterdam · Ex-Société Générale</span>
-          <a class="testi-li" href="https://www.linkedin.com/in/baiba-zvejniece-3a982b77/" target="_blank" rel="noopener"><i class="testi-li-badge">in</i> View Profile</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="testi-card rv" style="transition-delay:.2s">
-      <span class="testi-q">&ldquo;</span>
-      <p class="testi-text">Sibi delivers high-quality work and demonstrates great attention to detail. His professionalism and communication skills make him easy to work with. His reliability and availability make him a valuable member of the team.</p>
-      <div class="testi-rule"></div>
-      <div class="testi-author">
-        <div class="testi-av">LL</div>
-        <div class="testi-info">
-          <span class="testi-name">Lola Laffont</span>
-          <span class="testi-role">Compliance Officer | CAMS<br>Société Générale CIB (SGCIB)</span>
-          <a class="testi-li" href="https://www.linkedin.com/in/lola-laffont-5a05041a7/" target="_blank" rel="noopener"><i class="testi-li-badge">in</i> View Profile</a>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<hr class="div"/>
-
-<!-- CONTACT -->
-<section id="contact" class="contact-sec">
-  <div class="eyebrow rv">Get In Touch</div>
-  <h2 class="sec-title rv">Open to <em>Business Analyst</em> Opportunities</h2>
-  <p class="sec-sub rv">Based in Chennai · Available for on-site, hybrid, and remote roles across India and globally.</p>
-  <div class="contact-grid">
-    <div class="contact-links rl">
-      <a class="c-link" href="mailto:sibimohan0211@gmail.com"><div class="c-ico">✉️</div><div class="c-meta"><span>Email</span><strong>sibimohan0211@gmail.com</strong></div></a>
-      <a class="c-link" href="tel:+917904003513"><div class="c-ico">📞</div><div class="c-meta"><span>Phone</span><strong>+91 79040 03513</strong></div></a>
-      <a class="c-link" href="https://www.linkedin.com/in/sibimohan/" target="_blank" rel="noopener"><div class="c-ico">💼</div><div class="c-meta"><span>LinkedIn</span><strong>linkedin.com/in/sibimohan</strong></div></a>
-      <a class="c-link" href="#"><div class="c-ico">📍</div><div class="c-meta"><span>Location</span><strong>Chennai, Tamil Nadu, India</strong></div></a>
-    </div>
-    <div class="c-panel rr">
+    <div class="cpanel rr">
       <div class="avail">Actively seeking new opportunities</div>
       <h3>Ready to Deliver <em>Strategic Value</em> from Day One</h3>
-      <p>I bring a rare combination of applied AI implementation, financial compliance expertise, certified business analysis skills, and cross-functional global delivery experience. If you are looking for a BA who thinks strategically, communicates with precision, and executes with impact — let us talk.</p>
-      <a href="mailto:sibimohan0211@gmail.com" class="btn-gold">Reach Out →</a>
+      <p>3+ years of AML &amp; KYC expertise at Société Générale, IBM-Certified Business Analytics, MBA in Finance &amp; Information Systems, and hands-on Claude AI prototyping skills. I am actively seeking a Business Analyst role in financial services or FinTech where domain depth meets structured analytical thinking.</p>
+      <a href="mailto:sibimohan0211@gmail.com" class="btng">Reach Out →</a>
     </div>
   </div>
 </section>
-
 <footer>
-  <span class="foot-brand">Sibi M. — Business Analyst Portfolio</span>
-  <span class="foot-copy">© 2026 · Chennai, India · Open to Business Analyst Roles</span>
+  <span class="fbrand">Sibi M. — Business Analyst Portfolio</span>
+  <span class="fcopy">2026 · Chennai, India · Built for HR &amp; Hiring Professionals</span>
 </footer>
-
 <script>
-// Reveal — add anim-ready first so elements are visible until JS kicks in
-const revealEls = document.querySelectorAll(".rv,.rl,.rr");
-revealEls.forEach(el => el.classList.add("anim-ready"));
-
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add("show");
-      io.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
-revealEls.forEach(el => io.observe(el));
-
+// Scroll reveal — add .anim FIRST (so elements start hidden), then .on when in view
+(function(){
+  var els = document.querySelectorAll('.rv,.rl,.rr');
+  els.forEach(function(el){ el.classList.add('anim'); });
+  function check(){
+    els.forEach(function(el){
+      if(el.getBoundingClientRect().top < window.innerHeight - 50){
+        el.classList.add('on');
+      }
+    });
+  }
+  window.addEventListener('scroll', check, {passive:true});
+  window.addEventListener('resize', check, {passive:true});
+  check();
+})();
 // Skill bars
-const so = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.querySelectorAll(".sk-fill").forEach((bar, i) => {
-        const w = parseFloat(bar.getAttribute("data-w") || 0.8);
-        setTimeout(() => {
-          bar.style.width = (w * 100) + "%";
-          bar.classList.add("go");
-        }, i * 100);
-      });
-      so.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.25 });
-document.querySelectorAll(".sk-card").forEach(c => so.observe(c));
-
-// Active nav link
-window.addEventListener("scroll", () => {
-  let cur = "";
-  document.querySelectorAll("section[id], div[id]").forEach(s => {
-    if (window.scrollY >= s.offsetTop - 120) cur = s.id;
-  });
-  document.querySelectorAll(".nav-links a").forEach(a => {
-    a.classList.toggle("active", a.getAttribute("href") === "#" + cur);
-  });
-});
+(function(){
+  var fired = false;
+  function run(){
+    if(fired) return;
+    var cards = document.querySelectorAll('.skicard');
+    cards.forEach(function(card){
+      if(card.getBoundingClientRect().top < window.innerHeight - 60){
+        fired = true;
+        document.querySelectorAll('.kfill').forEach(function(b, i){
+          var w = parseFloat(b.getAttribute('data-w') || 0.8);
+          setTimeout(function(){ b.style.transform = 'scaleX(' + w + ')'; }, i * 90);
+        });
+      }
+    });
+  }
+  window.addEventListener('scroll', run, {passive:true});
+  run();
+})();
+// Active nav
+(function(){
+  var secs = document.querySelectorAll('section[id], div[id]');
+  var links = document.querySelectorAll('.nlinks a');
+  window.addEventListener('scroll', function(){
+    var cur = '';
+    secs.forEach(function(s){
+      if(window.scrollY >= s.offsetTop - 110) cur = s.id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('act', a.getAttribute('href') === '#' + cur);
+    });
+  }, {passive:true});
+})();
 </script>
 </body>
 </html>
